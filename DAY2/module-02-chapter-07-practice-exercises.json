@@ -1,0 +1,338 @@
+{
+  "_comment": "Coding practice exercises for Module 02, Chapter 07 – Nested Loops. Upload this JSON file to the chapter coding assessment.",
+  "format": "itseasynow.course.v1",
+  "questions": [
+    {
+      "type": "CODING",
+      "questionText": "Print a square grid of stars",
+      "problemStatement": "Read an integer n. Use nested for loops to print an n by n square of stars. Each row must contain n stars separated by a single space.",
+      "inputFormat": "A single positive integer n.",
+      "outputFormat": "Print n rows, each containing n stars separated by one space.",
+      "constraints": "1 <= n <= 20. Use nested for loops. Use print with end to keep stars on the same row.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "n = int(input())\n\n# Use nested for loops to print the square\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The outer loop controls rows. The inner loop prints n stars in each row. Print a newline after each row.",
+      "testCases": [
+        {
+          "input": "3\n",
+          "expectedOutput": "* * *\n* * *\n* * *\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "1\n",
+          "expectedOutput": "*\n",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "2\n",
+          "expectedOutput": "* *\n* *\n",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Display row and column positions",
+      "problemStatement": "Read two integers rows and columns. Use nested for loops to print every row and column position in the format row column. Use zero-based numbering.",
+      "inputFormat": "The first line contains rows. The second line contains columns.",
+      "outputFormat": "Print each row and column index pair on a separate line, with the row index first.",
+      "constraints": "1 <= rows <= 20. 1 <= columns <= 20.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "rows = int(input())\ncolumns = int(input())\n\n# Use nested for loops to print index pairs\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The outer loop iterates over row indexes and the inner loop iterates over column indexes.",
+      "testCases": [
+        {
+          "input": "2\n3\n",
+          "expectedOutput": "0 0\n0 1\n0 2\n1 0\n1 1\n1 2\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "1\n2\n",
+          "expectedOutput": "0 0\n0 1\n",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Print a multiplication table grid",
+      "problemStatement": "Read an integer n. Use nested for loops to print multiplication tables from 1 through n. For each table, display multipliers from 1 through 5 in the format i x j = result. Print a blank line after each table.",
+      "inputFormat": "A single positive integer n.",
+      "outputFormat": "Print n multiplication tables, each with five lines, followed by a blank line.",
+      "constraints": "1 <= n <= 10. Use nested for loops.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "n = int(input())\n\n# Use nested for loops to print the tables\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Use the outer loop for the table number and the inner loop for multipliers from 1 through 5.",
+      "testCases": [
+        {
+          "input": "1\n",
+          "expectedOutput": "1 x 1 = 1\n1 x 2 = 2\n1 x 3 = 3\n1 x 4 = 4\n1 x 5 = 5\n\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "2\n",
+          "expectedOutput": "1 x 1 = 1\n1 x 2 = 2\n1 x 3 = 3\n1 x 4 = 4\n1 x 5 = 5\n\n2 x 1 = 2\n2 x 2 = 4\n2 x 3 = 6\n2 x 4 = 8\n2 x 5 = 10\n\n",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Display all pairs whose sum equals a target",
+      "problemStatement": "Read an integer target. Use two nested loops to check all pairs (i, j), where both i and j range from 1 through 4. Print each pair on a separate line if i + j equals target.",
+      "inputFormat": "A single integer target.",
+      "outputFormat": "Print matching pairs in the format i j, one pair per line. If no pair matches, print nothing.",
+      "constraints": "Use two nested for loops. Both values must range from 1 through 4.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "target = int(input())\n\n# Use nested loops and an if condition\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Check every possible pair and print only the pairs whose sum equals the target.",
+      "testCases": [
+        {
+          "input": "5\n",
+          "expectedOutput": "1 4\n2 3\n3 2\n4 1\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "3\n",
+          "expectedOutput": "1 2\n2 1\n",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "10\n",
+          "expectedOutput": "",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Print the elements of a matrix",
+      "problemStatement": "Read the number of rows and columns, followed by the matrix values row by row. Store the values in a two-dimensional list. Use nested loops to print the matrix in rows, with values separated by a single space.",
+      "inputFormat": "The first line contains rows and the second line contains columns. The following rows * columns integers are provided row by row, separated by spaces.",
+      "outputFormat": "Print the matrix with each row on a separate line and values separated by a single space.",
+      "constraints": "1 <= rows <= 10. 1 <= columns <= 10. All matrix values are integers.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "rows = int(input())\ncolumns = int(input())\nmatrix = []\n\nfor _ in range(rows):\n    row = list(map(int, input().split()))\n    matrix.append(row)\n\n# Use nested loops to print the matrix\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The outer loop visits each row, while the inner loop visits each value in the current row.",
+      "testCases": [
+        {
+          "input": "2\n3\n1 2 3\n4 5 6\n",
+          "expectedOutput": "1 2 3\n4 5 6\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "1\n2\n8 9\n",
+          "expectedOutput": "8 9\n",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Count the number of times the inner loop executes",
+      "problemStatement": "Read two positive integers m and n. Use nested for loops to count how many times the inner loop body executes. The outer loop must run m times and the inner loop must run n times for every outer iteration. Print the count.",
+      "inputFormat": "The first line contains m. The second line contains n.",
+      "outputFormat": "Print the total number of inner loop executions.",
+      "constraints": "1 <= m <= 100. 1 <= n <= 100. Use nested loops and a counter.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "m = int(input())\nn = int(input())\ncount = 0\n\n# Use nested loops to update count\n\nprint(count)\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Increase the counter once during every inner loop iteration. The final count is m multiplied by n.",
+      "testCases": [
+        {
+          "input": "3\n2\n",
+          "expectedOutput": "6\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "4\n5\n",
+          "expectedOutput": "20\n",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "1\n7\n",
+          "expectedOutput": "7\n",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Find equal values in two lists",
+      "problemStatement": "Read two lists of integers. The first line contains the size of the first list, followed by its elements on one line. The next line contains the size of the second list, followed by its elements on one line. Use nested loops to print each value from the first list that is also present in the second list. Print each matching value only once, preserving the order in which it first appears in the first list.",
+      "inputFormat": "First line: n. Second line: n integers. Third line: m. Fourth line: m integers.",
+      "outputFormat": "Print common values separated by spaces on one line. If there are no common values, print an empty line.",
+      "constraints": "1 <= n, m <= 100. Use nested loops. Do not use sets or set intersection.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "n = int(input())\nfirst = list(map(int, input().split()))\nm = int(input())\nsecond = list(map(int, input().split()))\ncommon = []\n\n# Use nested loops to find unique common values\n\nprint(*common)\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "For each value in the first list, search the second list with an inner loop. Add a value only if it is found and has not already been added.",
+      "testCases": [
+        {
+          "input": "5\n1 2 3 4 5\n3\n3 5 7\n",
+          "expectedOutput": "3 5\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "3\n1 2 3\n2\n4 5\n",
+          "expectedOutput": "\n",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "4\n2 2 3 4\n3\n2 3 9\n",
+          "expectedOutput": "2 3\n",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Print a rectangular grid of numbers",
+      "problemStatement": "Read two integers rows and columns. Use nested loops to print a rectangular grid where each row contains the column numbers from 1 through columns. Separate values with a single space.",
+      "inputFormat": "The first line contains rows. The second line contains columns.",
+      "outputFormat": "Print the requested number of rows. Each row contains the numbers from 1 through columns separated by spaces.",
+      "constraints": "1 <= rows <= 20. 1 <= columns <= 20.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "rows = int(input())\ncolumns = int(input())\n\n# Use nested loops to print the rectangular grid\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The outer loop controls the number of rows. The inner loop prints the column numbers for each row.",
+      "testCases": [
+        {
+          "input": "2\n4\n",
+          "expectedOutput": "1 2 3 4\n1 2 3 4\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "3\n2\n",
+          "expectedOutput": "1 2\n1 2\n1 2\n",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Use nested while loops to print coordinate pairs",
+      "problemStatement": "Use nested while loops to print all coordinate pairs where the first value ranges from 1 through 2 and the second value ranges from 1 through 3. Print each pair in the format first second.",
+      "inputFormat": "No input.",
+      "outputFormat": "Print six coordinate pairs, one pair per line, in outer-loop then inner-loop order.",
+      "constraints": "Use two while loops. Reset the inner counter for each outer iteration.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "i = 1\n\n# Write the outer while loop\n# Initialize the inner counter inside the outer loop\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The outer counter controls the first coordinate. Initialize the inner counter to 1 each time the outer loop begins.",
+      "testCases": [
+        {
+          "input": "",
+          "expectedOutput": "1 1\n1 2\n1 3\n2 1\n2 2\n2 3\n",
+          "hidden": false,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Stop an inner loop using break",
+      "problemStatement": "Use nested for loops. The outer loop must run for i values 1 through 3. The inner loop must check j values 1 through 3, but use break to stop the inner loop when j equals 2. Print i and j for each iteration that reaches the print statement.",
+      "inputFormat": "No input.",
+      "outputFormat": "Print each i and j pair on a separate line.",
+      "constraints": "Use nested for loops and break inside the inner loop.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "for i in range(1, 4):\n    for j in range(1, 4):\n        # Break when j equals 2\n        # Otherwise print i and j\n        pass\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The break statement terminates only the nearest enclosing loop, which is the inner loop in this example. The outer loop continues.",
+      "testCases": [
+        {
+          "input": "",
+          "expectedOutput": "1 1\n2 1\n3 1\n",
+          "hidden": false,
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

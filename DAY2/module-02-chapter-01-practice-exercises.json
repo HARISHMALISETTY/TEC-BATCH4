@@ -1,0 +1,428 @@
+{
+  "_comment": "Module 02 - Chapter 1 practice exercises. All questions follow the itseasynow.course.v1 CODING schema and use Python 3 (language ID 71).",
+  "format": "itseasynow.course.v1",
+  "questions": [
+    {
+      "type": "CODING",
+      "questionText": "Exercise 1 - Positive, Negative or Zero",
+      "problemStatement": "Read an integer and determine whether it is positive, negative or zero.",
+      "inputFormat": "One integer.",
+      "outputFormat": "Print Positive, Negative or Zero.",
+      "constraints": "-10^9 <= number <= 10^9",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "number = int(input())\n# Check whether the number is positive, negative or zero\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Use if, elif and else to check the three possible cases.",
+      "testCases": [
+        {
+          "input": "12",
+          "expectedOutput": "Positive",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "-7",
+          "expectedOutput": "Negative",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "0",
+          "expectedOutput": "Zero",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Exercise 2 - Even or Odd",
+      "problemStatement": "Read an integer and check whether it is even or odd.",
+      "inputFormat": "One integer.",
+      "outputFormat": "Print Even if divisible by 2; otherwise print Odd.",
+      "constraints": "-10^9 <= number <= 10^9",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "number = int(input())\n# Check whether the number is even or odd\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Use the modulo operator (%) to check the remainder after division by 2.",
+      "testCases": [
+        {
+          "input": "8",
+          "expectedOutput": "Even",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "13",
+          "expectedOutput": "Odd",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "0",
+          "expectedOutput": "Even",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Exercise 3 - Voting Eligibility",
+      "problemStatement": "Read a person's age. A person aged 18 or above is eligible to vote.",
+      "inputFormat": "One integer age.",
+      "outputFormat": "Print Eligible to vote or Not eligible to vote.",
+      "constraints": "0 <= age <= 150",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "age = int(input())\n# Check voting eligibility\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Use an if-else statement to compare the age with 18.",
+      "testCases": [
+        {
+          "input": "21",
+          "expectedOutput": "Eligible to vote",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "16",
+          "expectedOutput": "Not eligible to vote",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "18",
+          "expectedOutput": "Eligible to vote",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Exercise 4 - Greatest of Two Numbers",
+      "problemStatement": "Read two integers and display the greater number. If both are equal, display Both are equal.",
+      "inputFormat": "Two lines, each containing one integer.",
+      "outputFormat": "Print the greater integer or Both are equal.",
+      "constraints": "-10^9 <= each number <= 10^9",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "a = int(input())\nb = int(input())\n# Compare the numbers and print the required result\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Use if, elif and else to check the two greater-than cases and equality.",
+      "testCases": [
+        {
+          "input": "25\n10",
+          "expectedOutput": "25",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "7\n19",
+          "expectedOutput": "19",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "12\n12",
+          "expectedOutput": "Both are equal",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Exercise 5 - Greatest of Three Numbers",
+      "problemStatement": "Read three integers and print the greatest number. If the greatest value is shared, print that value once.",
+      "inputFormat": "Three lines, each containing one integer.",
+      "outputFormat": "Print the greatest integer.",
+      "constraints": "-10^9 <= each number <= 10^9",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "a = int(input())\nb = int(input())\nc = int(input())\n# Find and print the greatest number\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Compare the three values using conditional statements and handle equal maximum values.",
+      "testCases": [
+        {
+          "input": "10\n25\n15",
+          "expectedOutput": "25",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "40\n12\n8",
+          "expectedOutput": "40",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "9\n18\n18",
+          "expectedOutput": "18",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Exercise 6 - Student Grade Calculator",
+      "problemStatement": "Read marks and print the grade: 90 and above Grade A; 75-89 Grade B; 60-74 Grade C; 40-59 Grade D; below 40 Fail.",
+      "inputFormat": "One integer mark.",
+      "outputFormat": "Print Grade A, Grade B, Grade C, Grade D or Fail.",
+      "constraints": "0 <= marks <= 100",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "marks = int(input())\n# Determine and print the student's grade\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Check the mark ranges in descending order using if-elif-else.",
+      "testCases": [
+        {
+          "input": "95",
+          "expectedOutput": "Grade A",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "82",
+          "expectedOutput": "Grade B",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "68",
+          "expectedOutput": "Grade C",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "50",
+          "expectedOutput": "Grade D",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "32",
+          "expectedOutput": "Fail",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Exercise 7 - Divisibility by Both 5 and 10",
+      "problemStatement": "Read an integer and check whether it is divisible by both 5 and 10.",
+      "inputFormat": "One integer.",
+      "outputFormat": "Print Divisible or Not divisible.",
+      "constraints": "-10^9 <= number <= 10^9",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "number = int(input())\n# Check divisibility by both 5 and 10\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Use modulo and the logical and operator to check both conditions.",
+      "testCases": [
+        {
+          "input": "50",
+          "expectedOutput": "Divisible",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "25",
+          "expectedOutput": "Not divisible",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "0",
+          "expectedOutput": "Divisible",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "12",
+          "expectedOutput": "Not divisible",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Exercise 8 - Weekend Checker",
+      "problemStatement": "Read a full English day name. The input may use uppercase or lowercase letters. Identify weekend days or working days.",
+      "inputFormat": "One line containing a valid English day name.",
+      "outputFormat": "Print Weekend for Saturday or Sunday; otherwise print Working day.",
+      "constraints": "Input is one valid English day name.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "day = input().strip().lower()\n# Check whether the day is Saturday, Sunday or a working day\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Normalize the input with lower() and use or to check Saturday and Sunday.",
+      "testCases": [
+        {
+          "input": "Sunday",
+          "expectedOutput": "Weekend",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "monday",
+          "expectedOutput": "Working day",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "SATURDAY",
+          "expectedOutput": "Weekend",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Exercise 9 - Age-Based Offer",
+      "problemStatement": "Read an age. Print Eligible if it is between 18 and 30, inclusive; otherwise print Not Eligible.",
+      "inputFormat": "One integer age.",
+      "outputFormat": "Print Eligible or Not Eligible.",
+      "constraints": "0 <= age <= 150",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "age = int(input())\n# Check whether the age is between 18 and 30, inclusive\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Use and to ensure both the lower and upper age limits are satisfied.",
+      "testCases": [
+        {
+          "input": "25",
+          "expectedOutput": "Eligible",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "17",
+          "expectedOutput": "Not Eligible",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "30",
+          "expectedOutput": "Eligible",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "31",
+          "expectedOutput": "Not Eligible",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Exercise 10 - Simple Calculator",
+      "problemStatement": "Read two numbers and an operator (+, -, *, /). Perform the selected operation. Print Invalid operator for unsupported operators and Cannot divide by zero for division by zero.",
+      "inputFormat": "Line 1: number; Line 2: number; Line 3: operator.",
+      "outputFormat": "Print the calculation result, Invalid operator, or Cannot divide by zero as applicable.",
+      "constraints": "The first two inputs are valid numbers; operator is one character; -10^6 <= each number <= 10^6.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "a = float(input())\nb = float(input())\noperator = input().strip()\n# Perform the selected operation using if-elif-else\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Use if-elif-else to select the operation. Before division, check whether the second number is zero.",
+      "testCases": [
+        {
+          "input": "12\n4\n+",
+          "expectedOutput": "16.0",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "12\n4\n-",
+          "expectedOutput": "8.0",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "12\n4\n*",
+          "expectedOutput": "48.0",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "12\n4\n/",
+          "expectedOutput": "3.0",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "12\n0\n/",
+          "expectedOutput": "Cannot divide by zero",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "12\n4\n%",
+          "expectedOutput": "Invalid operator",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

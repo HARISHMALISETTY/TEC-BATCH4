@@ -1,0 +1,374 @@
+{
+  "_comment": "Coding practice exercises for Module 02, Chapter 06 – Break, Continue and Pass. Upload this JSON file to the chapter coding assessment.",
+  "format": "itseasynow.course.v1",
+  "questions": [
+    {
+      "type": "CODING",
+      "questionText": "Stop the loop when the target number is reached",
+      "problemStatement": "Read an integer n. Use a for loop to process numbers from 1 through 10. Stop the loop when the current number equals n. Print each number before n, but do not print n. If n is greater than 10, print all numbers from 1 to 10.",
+      "inputFormat": "A single integer n.",
+      "outputFormat": "Print each processed number on a separate line.",
+      "constraints": "Use range() and break.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "n = int(input())\n\n# Use a for loop and break\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Use break when the loop variable equals n. Print the number only if the break condition has not been met.",
+      "testCases": [
+        {
+          "input": "5\n",
+          "expectedOutput": "1\n2\n3\n4\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "1\n",
+          "expectedOutput": "",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "12\n",
+          "expectedOutput": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Skip a particular number",
+      "problemStatement": "Read an integer skip_value. Use a for loop to print numbers from 1 through 10, but skip the number equal to skip_value. Use continue.",
+      "inputFormat": "A single integer skip_value.",
+      "outputFormat": "Print all numbers from 1 through 10 except skip_value, one per line. If skip_value is outside this range, print all numbers.",
+      "constraints": "Use a for loop and continue.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "skip_value = int(input())\n\n# Use a for loop and continue\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "When the loop variable equals skip_value, use continue to skip the print statement for that iteration.",
+      "testCases": [
+        {
+          "input": "5\n",
+          "expectedOutput": "1\n2\n3\n4\n6\n7\n8\n9\n10\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "1\n",
+          "expectedOutput": "2\n3\n4\n5\n6\n7\n8\n9\n10\n",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "15\n",
+          "expectedOutput": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Print only positive numbers until a negative number appears",
+      "problemStatement": "Read integers one by one. Stop reading when the user enters a negative number. Print each positive number entered. If the user enters zero, skip it and continue reading. Use a while loop with break and continue.",
+      "inputFormat": "A sequence of integers, one per line, terminated by a negative integer.",
+      "outputFormat": "Print each positive number before the terminating negative number, one per line. Do not print zero or the negative number.",
+      "constraints": "The input sequence always contains a negative terminating value. Use while, break and continue.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "while True:\n    number = int(input())\n\n    # Use break for negative values\n    # Use continue for zero\n    # Print positive values\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Use break to stop at a negative number. Use continue to skip zero. Print other values.",
+      "testCases": [
+        {
+          "input": "10\n0\n20\n-1\n",
+          "expectedOutput": "10\n20\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "0\n5\n-2\n",
+          "expectedOutput": "5\n",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "-5\n",
+          "expectedOutput": "",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Use pass as a placeholder for a selected value",
+      "problemStatement": "Read an integer n. Use a for loop from 1 through n. When the current number is 3, execute pass. Print every number from 1 through n. This exercise demonstrates that pass does not skip an iteration.",
+      "inputFormat": "A single integer n.",
+      "outputFormat": "Print every integer from 1 through n, one per line.",
+      "constraints": "1 <= n <= 100. Include pass in the conditional block for number 3.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "n = int(input())\n\nfor number in range(1, n + 1):\n    if number == 3:\n        # Use pass here\n        pass\n    print(number)\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The pass statement performs no operation. Therefore, the print statement still runs for the selected number.",
+      "testCases": [
+        {
+          "input": "5\n",
+          "expectedOutput": "1\n2\n3\n4\n5\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "3\n",
+          "expectedOutput": "1\n2\n3\n",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "2\n",
+          "expectedOutput": "1\n2\n",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Skip odd numbers using continue",
+      "problemStatement": "Read a positive integer n. Use a for loop from 1 through n. Use continue to skip odd numbers and print only even numbers.",
+      "inputFormat": "A single positive integer n.",
+      "outputFormat": "Print all even numbers from 1 through n, one per line. If no even number exists, print nothing.",
+      "constraints": "1 <= n <= 1000. Use continue and the modulus operator.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "n = int(input())\n\n# Use a for loop and continue to skip odd numbers\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "If number % 2 is not zero, use continue. Otherwise, print the number.",
+      "testCases": [
+        {
+          "input": "7\n",
+          "expectedOutput": "2\n4\n6\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "2\n",
+          "expectedOutput": "2\n",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "1\n",
+          "expectedOutput": "",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Find the first number divisible by 7",
+      "problemStatement": "Read a positive integer n. Search numbers from 1 through n. Use a for loop and break to stop at the first number divisible by 7. Print that number. If no such number exists, print Not found.",
+      "inputFormat": "A single positive integer n.",
+      "outputFormat": "Print the first number divisible by 7, or Not found.",
+      "constraints": "1 <= n <= 1000. Use break.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "n = int(input())\nfound = False\n\n# Search using a for loop and break\n\nif not found:\n    print(\"Not found\")\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Check each number in order. When a number is divisible by 7, print it, update found, and use break.",
+      "testCases": [
+        {
+          "input": "20\n",
+          "expectedOutput": "7\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "6\n",
+          "expectedOutput": "Not found\n",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "14\n",
+          "expectedOutput": "7\n",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Skip zero values while calculating a total",
+      "problemStatement": "Read five integers. Use a for loop and continue to ignore zero values. Calculate and print the sum of all non-zero values.",
+      "inputFormat": "Five integers, each on a separate line.",
+      "outputFormat": "Print the sum of all non-zero input values.",
+      "constraints": "Use a for loop, continue and an accumulator variable.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "total = 0\n\nfor _ in range(5):\n    number = int(input())\n    # Skip zero and add other values\n\nprint(total)\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "When the input is zero, continue to the next iteration. Otherwise, add the number to total.",
+      "testCases": [
+        {
+          "input": "10\n0\n5\n0\n-2\n",
+          "expectedOutput": "13\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "0\n0\n0\n0\n0\n",
+          "expectedOutput": "0\n",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "1\n2\n3\n4\n5\n",
+          "expectedOutput": "15\n",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Create a function placeholder using pass",
+      "problemStatement": "Define a function named display_message that contains only the pass statement. Call the function and then print Function called. This exercise demonstrates how pass allows an empty function body.",
+      "inputFormat": "No input.",
+      "outputFormat": "Print Function called.",
+      "constraints": "Define and call display_message(). Use pass as the function body.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "def display_message():\n    # Use pass as a placeholder\n    pass\n\ndisplay_message()\nprint(\"Function called\")\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Python requires a statement inside a function body. pass provides a valid placeholder without performing an operation.",
+      "testCases": [
+        {
+          "input": "",
+          "expectedOutput": "Function called\n",
+          "hidden": false,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Stop processing when the value exceeds a limit",
+      "problemStatement": "Read five integers. Process them in the given order. Print each value that is less than or equal to 50. As soon as a value greater than 50 is encountered, stop processing the remaining values using break.",
+      "inputFormat": "Five integers, each on a separate line.",
+      "outputFormat": "Print each value up to, but not including, the first value greater than 50. Print one value per line.",
+      "constraints": "Use a for loop and break.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "numbers = []\nfor _ in range(5):\n    numbers.append(int(input()))\n\n# Process the list using a for loop and break\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "Use break when a number is greater than 50. Print values only before that point.",
+      "testCases": [
+        {
+          "input": "10\n20\n60\n30\n40\n",
+          "expectedOutput": "10\n20\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "51\n10\n20\n30\n40\n",
+          "expectedOutput": "",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "5\n15\n25\n35\n45\n",
+          "expectedOutput": "5\n15\n25\n35\n45\n",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Demonstrate break, continue and pass in one program",
+      "problemStatement": "Read an integer n. Use a for loop from 1 through n. If the number is 2, use pass. If the number is 4, skip it using continue. If the number is 7, stop the loop using break. Print all other numbers. The pass statement should not prevent 2 from being printed.",
+      "inputFormat": "A single integer n.",
+      "outputFormat": "Print the numbers processed by the loop, excluding 4 and 7 and all numbers after 7. Print one number per line.",
+      "constraints": "1 <= n <= 20. Use break, continue and pass in the loop.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "n = int(input())\n\nfor number in range(1, n + 1):\n    if number == 2:\n        pass\n    if number == 4:\n        continue\n    if number == 7:\n        break\n    print(number)\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "pass does nothing, continue skips only the current iteration, and break terminates the loop.",
+      "testCases": [
+        {
+          "input": "10\n",
+          "expectedOutput": "1\n2\n3\n5\n6\n",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "5\n",
+          "expectedOutput": "1\n2\n3\n5\n",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "3\n",
+          "expectedOutput": "1\n2\n3\n",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

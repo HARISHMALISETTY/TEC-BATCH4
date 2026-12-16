@@ -1,0 +1,386 @@
+{
+  "_comment": "Coding practice questions for Module 02, Chapter 02 – Nested if Conditions. Upload this file to the chapter coding assessment.",
+  "format": "itseasynow.course.v1",
+  "questions": [
+    {
+      "type": "CODING",
+      "questionText": "Check voting eligibility with voter ID",
+      "problemStatement": "Write a Python program that accepts a person's age and whether they have a voter ID. First check whether the person is at least 18 years old. Only if this condition is satisfied, check whether they have a voter ID. Print the appropriate message.",
+      "inputFormat": "The first line contains an integer age. The second line contains a Boolean value: True or False.",
+      "outputFormat": "Print 'Not eligible to vote' if age is below 18. If age is at least 18, print 'Age requirement satisfied'. Then print 'Eligible to vote' if voter ID is True; otherwise print 'Voter ID required'.",
+      "constraints": "0 <= age <= 120. The second input is either True or False.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "age = int(input())\nhas_voter_id = input().strip() == \"True\"\n\n# Write your nested if statements here\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The outer if checks the age requirement. The inner if checks voter ID only when the age requirement is satisfied.",
+      "testCases": [
+        {
+          "input": "20\nTrue\n",
+          "expectedOutput": "Age requirement satisfied\nEligible to vote",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "20\nFalse\n",
+          "expectedOutput": "Age requirement satisfied\nVoter ID required",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "16\nTrue\n",
+          "expectedOutput": "Not eligible to vote",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Check student examination eligibility",
+      "problemStatement": "Write a program that accepts a student's attendance percentage and fee payment status. A student must have attendance of at least 75%. If the attendance requirement is satisfied, check whether the examination fee has been paid. Display the correct result.",
+      "inputFormat": "The first line contains an integer attendance percentage. The second line contains True or False to indicate whether the fee is paid.",
+      "outputFormat": "If attendance is below 75, print 'Not eligible due to low attendance'. Otherwise print 'Attendance requirement satisfied', followed by 'Eligible for examination' if the fee is paid or 'Please pay the examination fee' if it is not paid.",
+      "constraints": "0 <= attendance <= 100. Fee status is True or False.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "attendance = int(input())\nfee_paid = input().strip() == \"True\"\n\n# Write your nested if statements here\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The fee status is checked only after the attendance condition is satisfied.",
+      "testCases": [
+        {
+          "input": "80\nTrue\n",
+          "expectedOutput": "Attendance requirement satisfied\nEligible for examination",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "80\nFalse\n",
+          "expectedOutput": "Attendance requirement satisfied\nPlease pay the examination fee",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "60\nTrue\n",
+          "expectedOutput": "Not eligible due to low attendance",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Validate username and password",
+      "problemStatement": "Write a simple login validation program. Accept a username and password. First check whether the username is 'admin'. If it is correct, check whether the password is 'admin123'. Use nested if statements.",
+      "inputFormat": "The first line contains the username. The second line contains the password.",
+      "outputFormat": "Print 'Invalid username' if the username is incorrect. Otherwise print 'Username is correct' and then print 'Login successful' if the password is correct or 'Incorrect password' if it is incorrect.",
+      "constraints": "Username and password are non-empty strings.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "username = input().strip()\npassword = input().strip()\n\n# Write your nested if statements here\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The password check is placed inside the username condition, so it is performed only when the username is valid.",
+      "testCases": [
+        {
+          "input": "admin\nadmin123\n",
+          "expectedOutput": "Username is correct\nLogin successful",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "admin\nwrong\n",
+          "expectedOutput": "Username is correct\nIncorrect password",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "guest\nadmin123\n",
+          "expectedOutput": "Invalid username",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Determine employee bonus eligibility",
+      "problemStatement": "Accept an employee's years of experience and performance rating. An employee must have at least 2 years of experience. If this condition is satisfied, check whether the rating is at least 4. Use nested if statements to display the result.",
+      "inputFormat": "The first line contains an integer representing years of experience. The second line contains an integer performance rating.",
+      "outputFormat": "If experience is below 2, print 'Experience requirement not satisfied'. Otherwise print 'Experience requirement satisfied', followed by 'Eligible for bonus' if rating is at least 4 or 'Not eligible due to low rating' otherwise.",
+      "constraints": "0 <= experience <= 50. 1 <= rating <= 5.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "experience = int(input())\nrating = int(input())\n\n# Write your nested if statements here\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The program first checks experience and then checks the performance rating only for employees who satisfy the experience requirement.",
+      "testCases": [
+        {
+          "input": "4\n5\n",
+          "expectedOutput": "Experience requirement satisfied\nEligible for bonus",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "3\n2\n",
+          "expectedOutput": "Experience requirement satisfied\nNot eligible due to low rating",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "1\n5\n",
+          "expectedOutput": "Experience requirement not satisfied",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Check product purchase conditions",
+      "problemStatement": "Accept whether a customer is logged in and whether a product is in stock. First check the login status. If the customer is logged in, check product availability. Display whether the customer can place the order.",
+      "inputFormat": "The first line contains True or False for login status. The second line contains True or False for product availability.",
+      "outputFormat": "If login status is False, print 'Please log in'. Otherwise print 'Customer logged in' and then print 'Order can be placed' if the product is available or 'Product is out of stock' if it is unavailable.",
+      "constraints": "Both inputs are either True or False.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "logged_in = input().strip() == \"True\"\nin_stock = input().strip() == \"True\"\n\n# Write your nested if statements here\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The stock condition is checked only after confirming that the customer is logged in.",
+      "testCases": [
+        {
+          "input": "True\nTrue\n",
+          "expectedOutput": "Customer logged in\nOrder can be placed",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "True\nFalse\n",
+          "expectedOutput": "Customer logged in\nProduct is out of stock",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "False\nTrue\n",
+          "expectedOutput": "Please log in",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Check admission eligibility",
+      "problemStatement": "Accept a student's age and entrance examination score. The student must be at least 17 years old. If the age requirement is satisfied, check whether the score is at least 60. Use nested if statements to determine admission eligibility.",
+      "inputFormat": "The first line contains an integer age. The second line contains an integer entrance score.",
+      "outputFormat": "If age is below 17, print 'Age requirement not satisfied'. Otherwise print 'Age requirement satisfied', followed by 'Admission eligible' if score is at least 60 or 'Entrance score too low' otherwise.",
+      "constraints": "0 <= age <= 100. 0 <= score <= 100.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "age = int(input())\nscore = int(input())\n\n# Write your nested if statements here\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The entrance score is evaluated only after the minimum age requirement is met.",
+      "testCases": [
+        {
+          "input": "18\n75\n",
+          "expectedOutput": "Age requirement satisfied\nAdmission eligible",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "18\n45\n",
+          "expectedOutput": "Age requirement satisfied\nEntrance score too low",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "16\n90\n",
+          "expectedOutput": "Age requirement not satisfied",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Check ATM withdrawal conditions",
+      "problemStatement": "Accept an account balance and a withdrawal amount. First check whether the withdrawal amount is positive. If it is positive, check whether the balance is sufficient. Use nested if statements to display the result.",
+      "inputFormat": "The first line contains an integer account balance. The second line contains an integer withdrawal amount.",
+      "outputFormat": "If withdrawal amount is not positive, print 'Invalid withdrawal amount'. Otherwise print 'Valid withdrawal amount' and then print 'Withdrawal successful' if balance is at least the withdrawal amount or 'Insufficient balance' otherwise.",
+      "constraints": "0 <= balance <= 10000000. 0 <= withdrawal <= 10000000.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "balance = int(input())\nwithdrawal = int(input())\n\n# Write your nested if statements here\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The balance check is performed only when the withdrawal amount is valid.",
+      "testCases": [
+        {
+          "input": "5000\n2000\n",
+          "expectedOutput": "Valid withdrawal amount\nWithdrawal successful",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "1000\n2000\n",
+          "expectedOutput": "Valid withdrawal amount\nInsufficient balance",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "5000\n0\n",
+          "expectedOutput": "Invalid withdrawal amount",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Check access to a restricted page",
+      "problemStatement": "Accept whether a user is logged in and whether the user has administrator access. First check whether the user is logged in. If logged in, check administrator access. Use nested if statements to display the correct message.",
+      "inputFormat": "The first line contains True or False for login status. The second line contains True or False for administrator status.",
+      "outputFormat": "If the user is not logged in, print 'Please log in first'. Otherwise print 'Login successful' and then print 'Access granted' if administrator status is True or 'Access denied' otherwise.",
+      "constraints": "Both inputs are either True or False.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "logged_in = input().strip() == \"True\"\nis_admin = input().strip() == \"True\"\n\n# Write your nested if statements here\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The administrator permission is checked only after confirming that the user is logged in.",
+      "testCases": [
+        {
+          "input": "True\nTrue\n",
+          "expectedOutput": "Login successful\nAccess granted",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "True\nFalse\n",
+          "expectedOutput": "Login successful\nAccess denied",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "False\nTrue\n",
+          "expectedOutput": "Please log in first",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Determine discount eligibility",
+      "problemStatement": "Accept a customer's membership status and purchase amount. First check whether the customer is a member. If the customer is a member, check whether the purchase amount is at least 2000. Use nested if statements to determine whether the customer qualifies for a discount.",
+      "inputFormat": "The first line contains True or False for membership status. The second line contains an integer purchase amount.",
+      "outputFormat": "If the customer is not a member, print 'Membership required'. Otherwise print 'Membership verified' and then print 'Discount applicable' if the purchase amount is at least 2000 or 'Minimum purchase amount not reached' otherwise.",
+      "constraints": "Purchase amount is a non-negative integer.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "is_member = input().strip() == \"True\"\npurchase_amount = int(input())\n\n# Write your nested if statements here\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The purchase amount is checked only for customers who have membership.",
+      "testCases": [
+        {
+          "input": "True\n2500\n",
+          "expectedOutput": "Membership verified\nDiscount applicable",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "True\n1500\n",
+          "expectedOutput": "Membership verified\nMinimum purchase amount not reached",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "False\n3000\n",
+          "expectedOutput": "Membership required",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "CODING",
+      "questionText": "Check eligibility for a driving licence",
+      "problemStatement": "Accept a person's age and whether the person has passed the driving test. First check whether the person is at least 18 years old. If the age requirement is satisfied, check whether the driving test has been passed. Use nested if statements.",
+      "inputFormat": "The first line contains an integer age. The second line contains True or False for driving test status.",
+      "outputFormat": "If age is below 18, print 'Not eligible by age'. Otherwise print 'Age requirement satisfied' and then print 'Licence can be issued' if the test is passed or 'Driving test not passed' otherwise.",
+      "constraints": "0 <= age <= 120. Test status is True or False.",
+      "allowedLanguages": [
+        71
+      ],
+      "starterCode": {
+        "71": "age = int(input())\ntest_passed = input().strip() == \"True\"\n\n# Write your nested if statements here\n"
+      },
+      "timeLimitMs": 2000,
+      "memoryLimitKb": 262144,
+      "marks": 10,
+      "explanation": "The driving test result is checked only after the person meets the minimum age requirement.",
+      "testCases": [
+        {
+          "input": "21\nTrue\n",
+          "expectedOutput": "Age requirement satisfied\nLicence can be issued",
+          "hidden": false,
+          "weight": 1
+        },
+        {
+          "input": "21\nFalse\n",
+          "expectedOutput": "Age requirement satisfied\nDriving test not passed",
+          "hidden": true,
+          "weight": 1
+        },
+        {
+          "input": "17\nTrue\n",
+          "expectedOutput": "Not eligible by age",
+          "hidden": true,
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

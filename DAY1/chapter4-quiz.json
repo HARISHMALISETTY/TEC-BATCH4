@@ -1,0 +1,101 @@
+{
+  "format": "itseasynow.course.v1",
+  "questions": [
+    {
+      "type": "MCQ",
+      "questionText": "Which Python data type is used to store whole numbers?",
+      "optionA": "float",
+      "optionB": "int",
+      "optionC": "str",
+      "optionD": "bool",
+      "correctOption": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "explanation": "The int data type represents whole numbers without decimal points.",
+      "imageUrl": null
+    },
+    {
+      "type": "MCQ",
+      "questionText": "What is the data type of the value 45.75?",
+      "optionA": "int",
+      "optionB": "str",
+      "optionC": "float",
+      "optionD": "bool",
+      "correctOption": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "explanation": "A number containing a decimal point is represented as a float.",
+      "imageUrl": null
+    },
+    {
+      "type": "MCQ",
+      "questionText": "Which of the following is a valid Boolean value in Python?",
+      "optionA": "true",
+      "optionB": "FALSE",
+      "optionC": "True",
+      "optionD": "yes",
+      "correctOption": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "explanation": "Python Boolean literals are True and False, with the first letter capitalized.",
+      "imageUrl": null
+    },
+    {
+      "type": "MCQ",
+      "questionText": "What is the output of the following code?\n\nvalue = \"100\"\nprint(type(value))",
+      "optionA": "<class 'int'>",
+      "optionB": "<class 'float'>",
+      "optionC": "<class 'str'>",
+      "optionD": "<class 'bool'>",
+      "correctOption": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "explanation": "The quotation marks make 100 a string rather than an integer.",
+      "imageUrl": null
+    },
+    {
+      "type": "MSQ",
+      "questionText": "Which of the following values belong to the integer data type? Select all that apply.",
+      "optionA": "25",
+      "optionB": "-10",
+      "optionC": "25.5",
+      "optionD": "0",
+      "correctOptions": ["A", "B", "D"],
+      "marks": 2
+    },
+    {
+      "type": "MSQ",
+      "questionText": "Which statements about Python strings are correct? Select all that apply.",
+      "optionA": "Strings can be written using single quotes.",
+      "optionB": "Strings can be written using double quotes.",
+      "optionC": "Triple quotes can be used for multi-line strings.",
+      "optionD": "Every string must contain only alphabets.",
+      "correctOptions": ["A", "B", "C"],
+      "marks": 2
+    },
+    {
+      "type": "TRUE_FALSE",
+      "questionText": "The value 10.0 belongs to the float data type in Python.",
+      "correctOption": "TRUE",
+      "marks": 1
+    },
+    {
+      "type": "TRUE_FALSE",
+      "questionText": "The type() function is used to identify the data type of a value.",
+      "correctOption": "TRUE",
+      "marks": 1
+    },
+    {
+      "type": "FILL_BLANK",
+      "questionText": "The Python data type used to represent True or False values is ______.",
+      "acceptedAnswers": ["bool", "boolean"],
+      "marks": 1
+    },
+    {
+      "type": "FILL_BLANK",
+      "questionText": "The Python data type used to represent text is ______.",
+      "acceptedAnswers": ["str", "string"],
+      "marks": 1
+    }
+  ]
+}

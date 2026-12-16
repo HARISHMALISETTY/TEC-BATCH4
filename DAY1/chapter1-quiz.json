@@ -1,0 +1,103 @@
+
+{
+  "_comment": "Module 01 - Chapter 01 Quiz",
+  "format": "itseasynow.course.v1",
+  "questions": [
+    {
+      "type": "MCQ",
+      "questionText": "Who created the Python programming language?",
+      "optionA": "James Gosling",
+      "optionB": "Guido van Rossum",
+      "optionC": "Dennis Ritchie",
+      "optionD": "Brendan Eich",
+      "correctOption": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "explanation": "Guido van Rossum created Python, and its first public release was in 1991.",
+      "imageUrl": null
+    },
+    {
+      "type": "MCQ",
+      "questionText": "Which of the following is a commonly used application of Python?",
+      "optionA": "Web development",
+      "optionB": "Data analysis",
+      "optionC": "Artificial intelligence",
+      "optionD": "All of the above",
+      "correctOption": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "explanation": "Python is widely used in web development, data analysis, artificial intelligence and many other areas.",
+      "imageUrl": null
+    },
+    {
+      "type": "MCQ",
+      "questionText": "Which command is commonly used to check the installed Python version from a terminal?",
+      "optionA": "python --version",
+      "optionB": "python --install",
+      "optionC": "python --execute",
+      "optionD": "python --check",
+      "correctOption": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "explanation": "The command python --version displays the installed Python version when Python is available through that command.",
+      "imageUrl": null
+    },
+    {
+      "type": "MCQ",
+      "questionText": "Which file extension is commonly used for Python source code files?",
+      "optionA": ".java",
+      "optionB": ".html",
+      "optionC": ".py",
+      "optionD": ".css",
+      "correctOption": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "explanation": "Python source code files commonly use the .py extension.",
+      "imageUrl": null
+    },
+    {
+      "type": "MSQ",
+      "questionText": "Which of the following are tools or environments commonly used to write and execute Python code? Select all that apply.",
+      "optionA": "Visual Studio Code",
+      "optionB": "Jupyter Notebook",
+      "optionC": "Microsoft Excel",
+      "optionD": "PyCharm",
+      "correctOptions": ["A", "B", "D"],
+      "marks": 2
+    },
+    {
+      "type": "MSQ",
+      "questionText": "Which of the following are valid uses of Python?",
+      "optionA": "Machine learning",
+      "optionB": "Automation",
+      "optionC": "Data visualization",
+      "optionD": "Only designing HTML page layouts",
+      "correctOptions": ["A", "B", "C"],
+      "marks": 2
+    },
+    {
+      "type": "TRUE_FALSE",
+      "questionText": "Python is a general-purpose programming language that can be used for different types of applications.",
+      "correctOption": "TRUE",
+      "marks": 1
+    },
+    {
+      "type": "TRUE_FALSE",
+      "questionText": "Jupyter Notebook allows Python code to be executed in separate cells.",
+      "correctOption": "TRUE",
+      "marks": 1
+    },
+    {
+      "type": "FILL_BLANK",
+      "questionText": "The standard file extension used for Python source code files is □□□.",
+      "acceptedAnswers": [".py", "py"],
+      "marks": 1
+    },
+    {
+      "type": "FILL_BLANK",
+      "questionText": "The creator of Python is □□□□.",
+      "acceptedAnswers": ["Guido van Rossum", "Guido Van Rossum", "Guido"],
+      "marks": 1
+    }
+  ]
+}
