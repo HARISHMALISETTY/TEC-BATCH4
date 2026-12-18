@@ -111,3 +111,61 @@ also set() is used in type conversion as well.
 to cnvert from list to set,tuple to set, string to set.
 
 while cnverting from string to set, it will creates the set of random ordered of characters in string.
+
+Adding elements into set:
+---------------------------
+1.add()-->method inserts one element into a set
+2.update()-->method adds multiple elements from an iterable into a set.
+
+removing elements from set:
+---------------------------
+1.remove()-->removes a specified element raises error if element is not present
+2.discard()-->removes a specified element won't raises error if element is not present.
+3.pop()-->removes and returns an arbitrary element from set.
+4.clear()-->removes all elements from a set
+
+we can also use membership operators in and not in for sets aswell.
+
+we can also traverse a set using for loop but cant use range as set wont supports indexing.
+
+
+sets operations:
+----------------
+1.union -->| or union()
+    it combines both sets and removes duplicate values.
+    syntax:-->A|B or A.union(B)
+
+2.intersection-->& or intersection()
+    it identifies the values that exists in both sets and returns the same.
+    syntax:-->A&B or A.intersection(B)
+
+
+3.difference--> - or difference()
+    returns the elements that exsts in first set but do not exists in the second set.
+    syntax:-->A-B or A.difference(B)
+
+4.symmetric difference-->^ or symmetric_difference()
+    it will finds the unique elements from both sets 
+    syntax:-->A^B or A.symmetric_difference(B)
+
+to make sets immutable we can create frozensets with using method
+frozenset()
+
+eg: fset=frozenset({1,2,3})
+
+dictionaries:
+--------------
+A dictionary is a built-in data structure in python used to store
+data in the form of key-value pairs.
+
+unlike lists and tuples, where we access elements using indexes, dictionaries allows us to access values using keys.
+
+
+for eg:
+-------
+student_info={
+              "student_id":125435,
+              "student_name":"karthik",
+              "student_gender":"male",
+              "student_age":19
+              }
