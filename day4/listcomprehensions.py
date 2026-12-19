@@ -22,5 +22,7 @@ print(op1)
 ip_names=["suma","rama","krishna","balaji","shiva"]
 #create a new list of uppercase of exisitng names in list.
 
-op2=[x.upper() for x in ip_names]
-print(op2)
+op2=[x.upper() for x in ip_names]#list comprehension
+op2=tuple(x.upper() for x in ip_names) #tuple comprehension
+op2={x.upper() for x in ip_names}#set comprehension.
+print(op2,type(op2))

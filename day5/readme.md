@@ -169,3 +169,28 @@ student_info={
               "student_gender":"male",
               "student_age":19
               }
+
+        keys-->idetifies the information
+        value-->stores the actual infromation associated with that key.
+
+characterstics of dictionaries:
+--------------------------------
+1.key-value pair
+2.ordered
+3.mutable
+4.unique keys
+5.keys should be in form of strings
+
+Accessing values from dictionary using get():
+dict_name.get("key-name")
+if key is not available in dictinary then it will gives none.
+
+
+dictionaries having few methods to retrive information.they are said to be retreiving methods.
+1.keys()-->returns all the keys
+2.values()-->returns all the values
+3.items()-->returns all the key-value pairs.
+
+Adding,updating,deleting dictionary elements.
+1.we can add a new key-value pair by assigning a value to a new key.
+eg:dict_name["new_key"]=new_value
