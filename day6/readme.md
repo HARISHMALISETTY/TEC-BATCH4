@@ -58,3 +58,56 @@ we can simply call them by their name.
 2.arbitrary args(*args)-->stores the arguments in tuple
 3.keyword-arbitray args(**args)-->store the args in dictionary of key-value pairs
 4.default parameter
+5.lambda function-->simplest and shortest form of a function, we can use when we have single line of logic.
+here we will use lambda keyword instead of def keyword to define lambda function.
+
+Lambda function doesn't have any name, so it is also said to be anonymous function.
+
+A Module is a python file containing reusable code such as functions,variables and classes.
+
+In simple words, a module is a .py file that we can import and use in another python program.
+
+two types of modules -->
+1.user defined-->modules defined by the user as per the requirement.
+2.built-in-->python modules which are already available in python library.
+
+we have few builtin modules-->
+1.math-->Mathematical operations--> import math
+2.random-->generate random values--->import random
+3.os-->interact with operating system-->import os
+4.sys-->Access python runtime information-->imports sys
+5.statistics-->statistical calculations-->import statistics.
+
+
+In math, we have sqrt()-->to give square root of a num-->
+math.sqrt(9)
+pow()--> to calcualte power to num-->math.pow(2,3)
+pi-->to give pi value-->math.pi
+
+
+in random module-->
+random.randint(1,100)-->generates random numbers in b/w 1 and 100.
+
+
+organizing multiple modules in a specifid directories is called packaging.
+
+A package is a directory contains multiple modules which are nothing but .py files.
+
+In builtin functions, we have few functions
+commonly used to process collections such as  
+lists and tuples.
+
+map()--> this function will applies a given function to every element in an iterable and returns a map object containing the results.
+
+syntax: map(function,iterable)
+
+filter()-->this function selects the elements from an iterable based on a condition
+
+it keeps only the elements for which the function retursn True.
+
+filter(function,iterable.)
+
+zip()-->this function combines elements from 2 or more
+iterables position  by position.
+
+zip(iterable1,ieterable2,...)
