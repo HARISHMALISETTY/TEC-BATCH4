@@ -103,7 +103,7 @@ syntax: map(function,iterable)
 
 filter()-->this function selects the elements from an iterable based on a condition
 
-it keeps only the elements for which the function retursn True.
+it keeps only the elements for which the function returns True.
 
 filter(function,iterable.)
 
