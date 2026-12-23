@@ -1,0 +1,22 @@
+[
+    {
+        "u_name": "rahul",
+        "u_email": "rahul@gmail.com",
+        "u_pswd": "rahul@123"
+    },
+    {
+        "u_name": "krishna",
+        "u_email": "krishna@gmail.com",
+        "u_pswd": "krishna@123"
+    },
+    {
+        "u_name": "rama",
+        "u_email": "rama@gmail.com",
+        "u_pswd": "rama@1234"
+    },
+    {
+        "u_name": "kiran",
+        "u_email": "kiran@gmail.com",
+        "u_pswd": "kiran@123"
+    }
+]
