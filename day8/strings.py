@@ -52,6 +52,45 @@ li=[2,3,4,5,6,7,8,9]
 #     print(sl)
 
 
-k=int(input("enter the k value"))
-for i in range(len(li)-k+1):
-    print(li[i:i+k])
+# k=int(input("enter the k value"))
+# for i in range(len(li)-k+1):
+#     print(li[i:i+k])
+# set1={1,2,4,2,4,1}
+# print(set1)
+
+
+# union |
+# intersection &
+# DIfference -
+# symmetric difference ^
+# int()
+# x="12"
+# y=int(x)
+# print(y,type(y))
+# x=12
+# y=float(x)
+# print(y,type(y))
+# x=123
+# y=str(x)
+# print(y,type(y)\
+# 
+# i
+# int
+# a=10
+# b=100
+# print(type(a)) 
+
+# if condition1:
+#     statement
+# elif condition2:
+#     statement
+# else:
+#     statement
+
+# if condition:
+#     if condition:
+#         statement
+#     else:
+#         statement
+# else:
+
